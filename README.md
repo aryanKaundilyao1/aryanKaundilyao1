@@ -12,6 +12,11 @@
 <a href="https://www.jasconnect.co.in">
   <img src="https://img.shields.io/badge/JAS_CONNECT-0077A6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
+
+<a href="www.linkedin.com/in/aryan-kaundilya">
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 <a href="https://x.com/aryankaundilya_">
   <img src="https://img.shields.io/badge/TWITTER%20%2F%20X-181717?style=for-the-badge&logo=x&logoColor=white" />
 </a>
@@ -128,7 +133,15 @@ My interests lie at the intersection of software engineering, applied artificial
 
 <div align="center">
 
-<!-- Snake animation: complete the GitHub Actions setup first. -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake.svg" />
+  <img alt="GitHub contribution snake"
+    src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
