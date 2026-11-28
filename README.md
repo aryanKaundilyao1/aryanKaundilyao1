@@ -13,13 +13,14 @@
   <img src="https://img.shields.io/badge/JAS_CONNECT-0077A6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="www.linkedin.com/in/aryan-kaundilya">
+<a href="https://www.linkedin.com/in/aryan-kaundilya">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://x.com/aryankaundilya_">
   <img src="https://img.shields.io/badge/TWITTER%20%2F%20X-181717?style=for-the-badge&logo=x&logoColor=white" />
 </a>
+
 <a href="mailto:aryankaundilya.jas@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
@@ -111,9 +112,11 @@ My interests lie at the intersection of software engineering, applied artificial
 
 <br/><br/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=aryanKaundilyao1&theme=dark&hide_border=true&background=0D1117&ring=00E5D1&fire=00E5D1&currStreakLabel=00E5D1" alt="GitHub Streak" />
+<img width="100%" src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/contribution-stats.svg" alt="GitHub Contribution Statistics" />
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryanKaundilyao1&theme=github_dark" alt="Profile Summary" />
+<br/>
+
+<sub>Contribution statistics sourced from GitHub API and refreshed automatically.</sub>
 
 </div>
 
@@ -123,7 +126,7 @@ My interests lie at the intersection of software engineering, applied artificial
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanKaundilyao1&bg_color=0d1117&color=00e5d1&line=00e5d1&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/contribution-activity.svg" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
@@ -133,15 +136,18 @@ My interests lie at the intersection of software engineering, applied artificial
 
 <div align="center">
 
-
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake.svg" />
-  <img alt="GitHub contribution snake"
+  <img width="100%" alt="GitHub contribution snake"
     src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
 </picture>
+
+<br/>
+
+<sub>Automatically regenerated through GitHub Actions.</sub>
 
 </div>
 
@@ -154,4 +160,3 @@ My interests lie at the intersection of software engineering, applied artificial
 <sub>Engineer. Builder. Entrepreneur.</sub>
 
 </div>
-
