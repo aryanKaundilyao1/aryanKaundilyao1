@@ -1,29 +1,70 @@
 
-name: Generate Contribution Snake
+name: Update GitHub Profile Analytics
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+      - "scripts/generate_analytics.py"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
-      - name: Generate snake animation
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: aryanKaundilyao1
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#00e5d1
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00e5d1
 
-      - name: Publish snake animation
+      - name: Fetch GitHub contribution data
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+        run: |
+          gh api graphql \
+            -f login="${{ github.repository_owner }}" \
+            -f query='
+              query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                      weeks {
+                        contributionDays {
+                          date
+                          contributionCount
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ' > contributions.json
+
+      - name: Generate contribution analytics
+        run: python3 scripts/generate_analytics.py
+
+      - name: Publish all profile graphics
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
