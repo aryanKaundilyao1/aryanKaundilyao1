@@ -134,15 +134,24 @@ My interests lie at the intersection of software engineering, applied artificial
 
 ## Contribution Snake
 
+
+## Contribution Snake
+
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake.svg" />
-  <img width="100%" alt="GitHub contribution snake"
-    src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark-v2.svg" />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-v2.svg" />
+
+  <img
+    width="100%"
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/aryanKaundilyao1/aryanKaundilyao1/output/github-snake-dark-v2.svg" />
 </picture>
 
 <br/>
@@ -152,6 +161,7 @@ My interests lie at the intersection of software engineering, applied artificial
 </div>
 
 ---
+
 
 <div align="center">
 
