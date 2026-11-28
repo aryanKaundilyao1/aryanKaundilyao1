@@ -31,11 +31,11 @@ jobs:
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: aryanKaundilyao1
           github_token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
           outputs: |
-            dist/github-snake.svg?color_snake=#00e5d1
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00e5d1
+            dist/github-snake-v2.svg?palette=github-light&color_snake=#00e5d1
+            dist/github-snake-dark-v2.svg?palette=github-dark&color_snake=#00e5d1
 
       - name: Fetch GitHub contribution data
         env:
