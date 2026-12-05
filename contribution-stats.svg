@@ -1,0 +1,61 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="200"
+     viewBox="0 0 1000 200">
+
+<rect width="1000" height="200"
+      rx="12" fill="#0d1117"/>
+
+<g font-family="Arial, sans-serif"
+   text-anchor="middle">
+
+<text x="500" y="35" font-size="23"
+      font-weight="bold" fill="#00e5d1">
+    GitHub Contribution Statistics
+</text>
+
+
+    <text x="125" y="100" font-size="36"
+          font-weight="bold" fill="#ffffff">
+        515
+    </text>
+    <text x="125" y="135" font-size="16"
+          fill="#00e5d1">
+        Total Contributions
+    </text>
+    
+    <text x="375" y="100" font-size="36"
+          font-weight="bold" fill="#ffffff">
+        4
+    </text>
+    <text x="375" y="135" font-size="16"
+          fill="#00e5d1">
+        Current Streak
+    </text>
+    
+    <text x="625" y="100" font-size="36"
+          font-weight="bold" fill="#ffffff">
+        12
+    </text>
+    <text x="625" y="135" font-size="16"
+          fill="#00e5d1">
+        Longest Streak
+    </text>
+    
+    <text x="875" y="100" font-size="36"
+          font-weight="bold" fill="#ffffff">
+        107
+    </text>
+    <text x="875" y="135" font-size="16"
+          fill="#00e5d1">
+        Active Days
+    </text>
+    
+
+<text x="500" y="178" font-size="13"
+      fill="#8b949e">
+    Last 12 months | Automatically updated
+</text>
+
+</g>
+</svg>

@@ -1,0 +1,147 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="330"
+     viewBox="0 0 1000 330">
+
+<defs>
+    <linearGradient id="area"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+        <stop offset="0%"
+              stop-color="#00e5d1"
+              stop-opacity="0.4"/>
+        <stop offset="100%"
+              stop-color="#00e5d1"
+              stop-opacity="0.02"/>
+    </linearGradient>
+</defs>
+
+<rect width="1000" height="330"
+      rx="12" fill="#0d1117"/>
+
+<g font-family="Arial, sans-serif">
+
+<text x="500" y="35"
+      text-anchor="middle"
+      font-size="23" font-weight="bold"
+      fill="#00e5d1">
+    Contribution Activity
+</text>
+
+
+    <line x1="60" y1="260"
+          x2="950" y2="260"
+          stroke="#30363d"
+          stroke-dasharray="4 4"/>
+    <text x="45" y="264"
+          fill="#8b949e" font-size="12"
+          text-anchor="end">0</text>
+    
+    <line x1="60" y1="215"
+          x2="950" y2="215"
+          stroke="#30363d"
+          stroke-dasharray="4 4"/>
+    <text x="45" y="219"
+          fill="#8b949e" font-size="12"
+          text-anchor="end">30</text>
+    
+    <line x1="60" y1="170"
+          x2="950" y2="170"
+          stroke="#30363d"
+          stroke-dasharray="4 4"/>
+    <text x="45" y="174"
+          fill="#8b949e" font-size="12"
+          text-anchor="end">60</text>
+    
+    <line x1="60" y1="125"
+          x2="950" y2="125"
+          stroke="#30363d"
+          stroke-dasharray="4 4"/>
+    <text x="45" y="129"
+          fill="#8b949e" font-size="12"
+          text-anchor="end">90</text>
+    
+    <line x1="60" y1="80"
+          x2="950" y2="80"
+          stroke="#30363d"
+          stroke-dasharray="4 4"/>
+    <text x="45" y="84"
+          fill="#8b949e" font-size="12"
+          text-anchor="end">120</text>
+    
+
+<polygon points="60,260 60.00,257.00 77.12,252.50 94.23,258.50 111.35,255.50 128.46,252.50 145.58,260.00 162.69,260.00 179.81,254.00 196.92,257.00 214.04,257.00 231.15,251.00 248.27,251.00 265.38,258.50 282.50,260.00 299.62,252.50 316.73,246.50 333.85,254.00 350.96,225.50 368.08,255.50 385.19,252.50 402.31,260.00 419.42,254.00 436.54,255.50 453.65,249.50 470.77,260.00 487.88,251.00 505.00,255.50 522.12,254.00 539.23,260.00 556.35,255.50 573.46,249.50 590.58,257.00 607.69,257.00 624.81,249.50 641.92,248.00 659.04,258.50 676.15,260.00 693.27,257.00 710.38,234.50 727.50,231.50 744.62,243.50 761.73,248.00 778.85,254.00 795.96,260.00 813.08,252.50 830.19,255.50 847.31,251.00 864.42,237.50 881.54,240.50 898.65,258.50 915.77,215.00 932.88,83.00 950.00,80.00 950,260" fill="url(#area)"/>
+
+<polyline points="60.00,257.00 77.12,252.50 94.23,258.50 111.35,255.50 128.46,252.50 145.58,260.00 162.69,260.00 179.81,254.00 196.92,257.00 214.04,257.00 231.15,251.00 248.27,251.00 265.38,258.50 282.50,260.00 299.62,252.50 316.73,246.50 333.85,254.00 350.96,225.50 368.08,255.50 385.19,252.50 402.31,260.00 419.42,254.00 436.54,255.50 453.65,249.50 470.77,260.00 487.88,251.00 505.00,255.50 522.12,254.00 539.23,260.00 556.35,255.50 573.46,249.50 590.58,257.00 607.69,257.00 624.81,249.50 641.92,248.00 659.04,258.50 676.15,260.00 693.27,257.00 710.38,234.50 727.50,231.50 744.62,243.50 761.73,248.00 778.85,254.00 795.96,260.00 813.08,252.50 830.19,255.50 847.31,251.00 864.42,237.50 881.54,240.50 898.65,258.50 915.77,215.00 932.88,83.00 950.00,80.00"
+          fill="none"
+          stroke="#00e5d1"
+          stroke-width="3"
+          stroke-linejoin="round"
+          stroke-linecap="round"/>
+
+
+    <text x="60.0" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Nov</text>
+    
+    <text x="128.46153846153845" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Dec</text>
+    
+    <text x="196.92307692307693" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Jan</text>
+    
+    <text x="265.38461538461536" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Feb</text>
+    
+    <text x="333.84615384615387" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Mar</text>
+    
+    <text x="402.3076923076923" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Apr</text>
+    
+    <text x="470.7692307692308" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">May</text>
+    
+    <text x="539.2307692307693" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Jun</text>
+    
+    <text x="607.6923076923077" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Jul</text>
+    
+    <text x="676.1538461538462" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Aug</text>
+    
+    <text x="744.6153846153846" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Sep</text>
+    
+    <text x="813.0769230769231" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Oct</text>
+    
+    <text x="881.5384615384615" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Nov</text>
+    
+    <text x="950.0" y="285"
+          fill="#8b949e" font-size="12"
+          text-anchor="middle">Nov</text>
+    
+
+<text x="500" y="315"
+      text-anchor="middle"
+      font-size="13" fill="#8b949e">
+    515 contributions | Weekly activity
+</text>
+
+</g>
+</svg>
